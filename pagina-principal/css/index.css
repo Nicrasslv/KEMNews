@@ -1,10 +1,4 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;}  
-
-    * {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -267,4 +261,76 @@ footer a {
 footer a:hover {
     color: #c81e14;
     text-decoration: underline;
+}  
+
+/* Responsividade para Tablets */
+@media (max-width: 900px) {
+    .caixa-imagem-e-colunas {
+        flex-direction: column;
+    }
+
+    .imagem-principal img {
+        height: 320px;
+    }
+
+    .ultimas-noticias {
+        flex-wrap: wrap;
+    }
+
+    .veja-mais1, .veja-mais2, .veja-mais3 {
+        flex: 1 1 45%;
+    }
+}
+
+/* Responsividade para Telemóveis */
+@media (max-width: 600px) {
+    .logo {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo input {
+        width: 100%;
+    }
+
+    .menu-navegacao {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .imagem-principal img {
+        height: 220px;
+    }
+
+    .coluna1, .coluna2, .coluna3 {
+        flex-direction: column;
+    }
+
+    .imagem-adri img,
+    .imagem-hubble img,
+    .imagem-ditadura img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .veja-mais1, .veja-mais2, .veja-mais3 {
+        flex: 1 1 100%;
+    }
+
+    body > section form {
+        flex-direction: column;
+    }
+
+    body > section input,
+    body > section button {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
 }
