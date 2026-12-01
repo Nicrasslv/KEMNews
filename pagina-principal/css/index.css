@@ -12,8 +12,7 @@
 }
 
 body {
-    max-width: 1100px;
-    margin: 0 auto;
+    width: 100%;
     background-color: #ffffff;
 }
 
@@ -62,8 +61,9 @@ body {
 
 .imagem-principal img {
     width: 100%;
-    height: 320px;
+    height: 440px;
     object-fit: cover;
+    object-position: top center;
     display: block;
 }
 
@@ -133,4 +133,138 @@ body {
     font-size: 12px;
     color: #555555;
     line-height: 1.4;
+}
+
+.titulo-ultimas {
+    color: #c81e14;
+    font-size: 19px;
+    padding: 10px 25px 8px 25px;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #c81e14;
+    margin: 0 25px 20px 25px;
+}
+
+.ultimas-noticias {
+    display: flex;
+    gap: 20px;
+    padding: 0 25px;
+}
+
+.veja-mais1, .veja-mais2, .veja-mais3 {
+    flex: 1;
+    border: 1px solid #d9d9d9;
+    padding: 14px;
+    background-color: #ffffff;
+}
+
+
+.veja-mais1 img,
+.veja-mais2 img,
+.veja-mais3 img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.cateney, .albert, .osama {
+    display: block;
+    color: #c81e14;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.veja-mais1 h3,
+.veja-mais2 h3,
+.veja-mais3 h3 {
+    font-size: 16px;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.veja-mais1 h3 a,
+.veja-mais2 h3 a,
+.veja-mais3 h3 a {
+    color: #111111;
+    text-decoration: none;
+}
+
+.veja-mais1 h3 a:hover,
+.veja-mais2 h3 a:hover,
+.veja-mais3 h3 a:hover {
+    color: #c81e14;
+    text-decoration: underline;
+}
+
+.veja-mais1 p,
+.veja-mais2 p,
+.veja-mais3 p {
+    font-size: 13px;
+    color: #555555;
+    line-height: 1.4;
+}
+
+body > section {
+    background-color: #fceeed;
+    border: 1px solid #f5d3d0;
+    margin: 28px 25px 25px 25px;
+    padding: 22px;
+    text-align: center;
+}
+
+body > section h3 {
+    font-size: 15px;
+    margin-bottom: 14px;
+    text-transform: capitalize;
+}
+
+body > section form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+body > section input {
+    width: 300px;
+    padding: 9px 12px;
+    border: 1px solid #b5b5b5;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+body > section button {
+    background-color: #c81e14;
+    color: #ffffff;
+    border: none;
+    padding: 9px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+footer {
+    border-top: 3px solid #c81e14;
+    margin: 0 25px 25px 25px;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #555555;
+}
+
+footer a {
+    color: #555555;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #c81e14;
+    text-decoration: underline;
 }
