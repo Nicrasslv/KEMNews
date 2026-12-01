@@ -3,3 +3,34 @@
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;}  
+
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.logo img {
+    height: 55px;
+}
+
+.logo input {
+    width: 260px;
+    padding: 8px 12px;
+    border: 1px solid #b5b5b5;
+    text-align: center;
+}
