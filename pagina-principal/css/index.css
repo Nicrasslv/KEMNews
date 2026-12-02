@@ -263,6 +263,15 @@ footer a:hover {
     text-decoration: underline;
 }  
 
+.menu-navegacao a:hover {
+    color: #ffd166;
+    text-decoration: underline;
+}
+
+/* Quando clicar/pressionar o link */
+.menu-navegacao a:active {
+    color: #000000;
+}
 /* Responsividade para Tablets */
 @media (max-width: 900px) {
     .caixa-imagem-e-colunas {
@@ -334,3 +343,4 @@ footer a:hover {
         text-align: center;
     }
 }
+
