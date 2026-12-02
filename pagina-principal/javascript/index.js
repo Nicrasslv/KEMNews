@@ -1,4 +1,4 @@
-const formulario = document.querySelector('body > section form');
+const formulario = document.querySelector('.receberEMail form');
 const campoEmail = document.querySelector('#email');
 
 formulario.addEventListener('submit', function (evento) {
