@@ -15,7 +15,7 @@
     </div>
     <div class="menu">
         <div class="centro">
-            <a href="pagina-principal/index.html">Início</a>
+            <a href="index.html">Início</a>
             <a href="">Política</a>
             <a href="">Esportes</a>
             <a href="">Tecnologia</a>
@@ -28,17 +28,17 @@
         <div class="principal">
             <div class="formulario">
                 <p>Nome</p>
-                <input type="text" placeholder="Seu nome">
+                <input type="text" id="nome" placeholder="Seu nome">
                 <p>Email</p>
-                <input type="text" placeholder="Seu@email.com">
+                <input type="text" id="email" placeholder="Seu@email.com">
                 <p>Assunto</p>
-                <input type="text" placeholder="Sugestão de pauta, dúvida...">
+                <input type="text" id="assunto" placeholder="Sugestão de pauta, dúvida...">
                 <p>Mensagem</p>
-                <textarea></textarea>
+                <textarea id="mensagem"></textarea>
 
                 <br>
 
-                <button class="enviar">Enviar mensagem</button>
+                <button class="enviar" onclick="enviar()">Enviar mensagem</button>
             </div>
             <div class="canais">
                 <h3>Nosso email:</h3>
@@ -56,5 +56,6 @@
             <span class="direita">Sobre | Contato</span>
         </div>
     </div>
-</body>
+    <script src="Contatos.js"></script>
+</body>0
 </html>
