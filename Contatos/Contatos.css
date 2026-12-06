@@ -4,19 +4,31 @@ body{
     font-size: 14px;
 }
 :root{
-  --vermelho: #c4170c;
-  --laranja: orange;
-  --cinza: gray;
-  --cinza-claro: lightgray;
+    --vermelho: #c4170c;
+    --laranja: orange;
+    --cinza: gray;
+    --cinza-claro: lightgray;
 }
 .topo{
     height: 80px;
 }
 .centro {
-  width: 1000px;
-  margin: auto;
+    width: 1000px;
+    margin: auto;
+}
+.menu {
+    background-color: var(--vermelho);
+    height: 45px;
+    border-bottom: 3px solid var(--laranja);
 }
 .logo {
-  float: left;
-  margin-top: 25px;
+    height: 60px;
+    margin: 0;
+}
+.menu a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 25px;
+    line-height: 45px;
 }
