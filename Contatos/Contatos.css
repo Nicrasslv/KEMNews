@@ -32,3 +32,15 @@ body{
     margin-right: 25px;
     line-height: 45px;
 }
+.titulo {
+    color: var(--vermelho);
+    border-bottom: 2px solid var(--vermelho);
+    padding-bottom: 8px;
+}
+.principal {
+    display: flex;
+}
+.formulario {
+    width: 700px;
+    margin-right: 15px;
+}
