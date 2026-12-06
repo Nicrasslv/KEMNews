@@ -40,7 +40,63 @@ body{
 .principal {
     display: flex;
 }
-.formulario {
+.formulario{
     width: 700px;
     margin-right: 15px;
+}
+.formulario p{
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+input{
+    box-sizing: border-box;
+    width: 100%;
+    height: 35px;
+    margin-bottom: 10px;
+    border: 2px solid var(--cinza);
+}
+textarea{
+    box-sizing: border-box;
+    width: 100%;
+    height: 90px;
+    border: 2px solid var(--cinza);
+}
+.enviar{
+    background-color: var(--vermelho);  /* EDITAR: cor do botao enviar */
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px 15px;
+    margin-top: 10px;
+}
+.canais{
+    box-sizing: border-box;
+    width: 260px;
+    border: 1px solid var(--cinza-claro);
+    padding: 10px;
+}
+.canais p{
+    font-size: 11px;
+    color: var(--cinza);
+}
+.imaa{
+    background-color: var(--cinza-claro);
+    height: 90px;
+    text-align: center;
+    line-height: 90px;
+    border: 1px dashed var(--cinza);
+    overflow: hidden;
+}
+.imaa img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.rodape{
+    margin-top: 60px;
+    border-top: 2px solid var(--vermelho);
+    font-size: 11px;
+    color: var(--cinza);
+    padding-top: 8px;
 }
