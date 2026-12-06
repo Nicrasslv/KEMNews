@@ -100,3 +100,31 @@ textarea{
     color: var(--cinza);
     padding-top: 8px;
 }
+.direita{
+    float: right;
+}
+@media (max-width: 768px) {
+    .centro{
+        width: 90%;
+    }
+    .topo .centro{
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+    .logo{
+        margin-bottom: 15px;
+    }
+    .menu{
+        height: auto;
+        padding: 5px 0;
+    }
+    .menu a{
+        display: inline-block;
+        line-height: 35px;
+        margin-right: 15px;
+    }
+    .principal{
+        display: block;
+    }
+}
