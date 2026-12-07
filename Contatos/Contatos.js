@@ -1,5 +1,3 @@
-// Essa funcao e chamada quando clica no botao "Enviar mensagem"
-// (o onclick="enviar()" la no HTML)
 function enviar(){
   var nome = document.getElementById("nome").value;
   var email = document.getElementById("email").value;
@@ -10,5 +8,5 @@ function enviar(){
 }
   else{
     alert("Mensagem enviada com sucesso!");
-}
+  }
 }
